@@ -15,15 +15,10 @@ export type TAccessibility = TScreenReaders
 export type TBackgroundAttachment = 'bg-fixed' | 'bg-local' | 'bg-scroll'
 
 export type TBackgroundClip =
-  | 'bg-clip-border'
-  | 'bg-clip-padding'
-  | 'bg-clip-content'
-  | 'bg-clip-text'
+  'bg-clip-border' | 'bg-clip-padding' | 'bg-clip-content' | 'bg-clip-text'
 
 export type TBackgroundOrigin =
-  | 'bg-origin-border'
-  | 'bg-origin-padding'
-  | 'bg-origin-content'
+  'bg-origin-border' | 'bg-origin-padding' | 'bg-origin-content'
 
 export type TBackgroundRepeat =
   | 'bg-repeat'
@@ -3273,13 +3268,7 @@ export type TRingColor =
   | 'ring-active-background'
 
 export type TRingWidth =
-  | 'ring-0'
-  | 'ring-1'
-  | 'ring-2'
-  | 'ring-4'
-  | 'ring-8'
-  | 'ring'
-  | 'ring-inset'
+  'ring-0' | 'ring-1' | 'ring-2' | 'ring-4' | 'ring-8' | 'ring' | 'ring-inset'
 
 export type TRingOpacity =
   | 'ring-opacity-0'
@@ -3541,18 +3530,19 @@ export type TRingOffsetWidth =
   | 'ring-offset-8'
 
 export type TOutlineOffset =
-  | 'outline-0'
-  | 'outline-1'
-  | 'outline-2'
-  | 'outline-4'
-  | 'outline-8'
+  'outline-0' | 'outline-1' | 'outline-2' | 'outline-4' | 'outline-8'
 
 export type TOutlineWidth =
   | 'outline-0'
+  | '-outline-0'
   | 'outline-1'
+  | '-outline-1'
   | 'outline-2'
+  | '-outline-2'
   | 'outline-4'
+  | '-outline-4'
   | 'outline-8'
+  | '-outline-8'
 
 export type TOutlineColor =
   | 'outline-inherit'
@@ -4220,11 +4210,7 @@ export type TOpacity =
   | 'opacity-100'
 
 export type TEffects =
-  | TMixBlendMode
-  | TBackgroundBlendMode
-  | TBoxShadow
-  | TBoxShadowColor
-  | TOpacity
+  TMixBlendMode | TBackgroundBlendMode | TBoxShadow | TBoxShadowColor | TOpacity
 
 export type TTransitionProperty =
   | 'transition-none'
@@ -4247,10 +4233,7 @@ export type TTransitionDuration =
   | 'duration'
 
 export type TTransitionTimingFunction =
-  | 'ease-linear'
-  | 'ease-in'
-  | 'ease-out'
-  | 'ease-in-out'
+  'ease-linear' | 'ease-in' | 'ease-out' | 'ease-in-out'
 
 export type TTransitionDelay =
   | 'delay-75'
@@ -4437,10 +4420,7 @@ export type TFilters =
   | TBackdropSepia
 
 export type TFlexDirection =
-  | 'flex-row'
-  | 'flex-row-reverse'
-  | 'flex-col'
-  | 'flex-col-reverse'
+  'flex-row' | 'flex-row-reverse' | 'flex-col' | 'flex-col-reverse'
 
 export type TFlexWrap = 'flex-nowrap' | 'flex-wrap' | 'flex-wrap-reverse'
 
@@ -4457,6 +4437,7 @@ export type TAlignContent =
   | 'content-end'
   | 'content-between'
   | 'content-around'
+  | 'content-baseline'
 
 export type TAlignSelf =
   | 'self-auto'
@@ -4474,6 +4455,7 @@ export type TPlaceContent =
   | 'place-content-around'
   | 'place-content-evenly'
   | 'place-content-stretch'
+  | 'place-content-baseline'
 
 export type TPlaceItems =
   | 'place-items-auto'
@@ -4481,6 +4463,7 @@ export type TPlaceItems =
   | 'place-items-center'
   | 'place-items-end'
   | 'place-items-stretch'
+  | 'place-items-baseline'
 
 export type TPlaceSelf =
   | 'place-self-auto'
@@ -4640,10 +4623,7 @@ export type TGridTemplateColumns =
   | 'grid-cols-none'
 
 export type TGridAutoColumns =
-  | 'auto-cols-auto'
-  | 'auto-cols-min'
-  | 'auto-cols-max'
-  | 'auto-cols-fr'
+  'auto-cols-auto' | 'auto-cols-min' | 'auto-cols-max' | 'auto-cols-fr'
 
 export type TGridColumn =
   | 'col-auto'
@@ -4703,10 +4683,7 @@ export type TGridTemplateRows =
   | 'grid-rows-none'
 
 export type TGridAutoRows =
-  | 'auto-rows-auto'
-  | 'auto-rows-min'
-  | 'auto-rows-max'
-  | 'auto-rows-fr'
+  'auto-rows-auto' | 'auto-rows-min' | 'auto-rows-max' | 'auto-rows-fr'
 
 export type TGridRow =
   | 'row-auto'
@@ -5449,10 +5426,7 @@ export type TPointerEvents = 'pointer-events-none' | 'pointer-events-auto'
 export type TResize = 'resize-none' | 'resize' | 'resize-y' | 'resize-x'
 
 export type TUserSelect =
-  | 'select-none'
-  | 'select-text'
-  | 'select-all'
-  | 'select-auto'
+  'select-none' | 'select-text' | 'select-all' | 'select-auto'
 
 export type TScrollSnap =
   | 'snap-start'
@@ -6521,8 +6495,7 @@ export type TDisplay =
   | 'hidden'
 
 export type TBoxDecorationBreak =
-  | 'box-decoration-slice'
-  | 'box-decoration-clone'
+  'box-decoration-slice' | 'box-decoration-clone'
 
 export type TBoxSizing = 'box-border' | 'box-content'
 
@@ -6571,7 +6544,7 @@ export type TOverscrollBehavior =
 
 export type TPosition = 'static' | 'fixed' | 'absolute' | 'relative' | 'sticky'
 
-export type TVisibility = 'visible' | 'invisible'
+export type TVisibility = 'visible' | 'invisible' | 'collapse'
 
 export type TBreakBefore =
   | 'break-before-auto'
@@ -6914,13 +6887,7 @@ export type TInset =
   | 'left-full'
 
 export type TZIndex =
-  | 'z-0'
-  | 'z-10'
-  | 'z-20'
-  | 'z-30'
-  | 'z-40'
-  | 'z-50'
-  | 'z-auto'
+  'z-0' | 'z-10' | 'z-20' | 'z-30' | 'z-40' | 'z-50' | 'z-auto'
 
 export type TAspectRatio = 'aspect-auto' | 'aspect-square' | 'aspect-video'
 
@@ -7044,11 +7011,7 @@ export type TWidth =
   | 'w-fit'
 
 export type TMinWidth =
-  | 'min-w-0'
-  | 'min-w-full'
-  | 'min-w-min'
-  | 'min-w-max'
-  | 'min-w-fit'
+  'min-w-0' | 'min-w-full' | 'min-w-min' | 'min-w-max' | 'min-w-fit'
 
 export type TMaxWidth =
   | 'max-w-0'
@@ -7184,14 +7147,10 @@ export type TMaxHeight =
   | 'max-h-fit'
 
 export type TSizing =
-  | TWidth
-  | TMinWidth
-  | TMaxWidth
-  | THeight
-  | TMinHeight
-  | TMaxHeight
+  TWidth | TMinWidth | TMaxWidth | THeight | TMinHeight | TMaxHeight
 
 export type TFill =
+  | 'fill-none'
   | 'fill-inherit'
   | 'fill-current'
   | 'fill-transparent'
@@ -7228,6 +7187,7 @@ export type TFill =
   | 'fill-active-background'
 
 export type TStroke =
+  | 'stroke-none'
   | 'stroke-inherit'
   | 'stroke-current'
   | 'stroke-transparent'
@@ -7459,10 +7419,7 @@ export type TTextAlign =
 export type TTextDecoration = 'underline' | 'line-through' | 'no-underline'
 
 export type TTextTransform =
-  | 'uppercase'
-  | 'lowercase'
-  | 'capitalize'
-  | 'normal-case'
+  'uppercase' | 'lowercase' | 'capitalize' | 'normal-case'
 
 export type TTextOverflow = 'truncate' | 'text-ellipsis' | 'text-clip'
 
@@ -7483,7 +7440,8 @@ export type TWhitespace =
   | 'whitespace-pre-line'
   | 'whitespace-pre-wrap'
 
-export type TWordBreak = 'break-normal' | 'break-words' | 'break-all'
+export type TWordBreak =
+  'break-normal' | 'break-words' | 'break-all' | 'break-keep'
 
 export type TTextDecorationStyle =
   | 'decoration-solid'
@@ -7493,10 +7451,7 @@ export type TTextDecorationStyle =
   | 'decoration-wavy'
 
 export type TFontFamily =
-  | 'font-sans'
-  | 'font-serif'
-  | 'font-mono'
-  | 'font-title'
+  'font-sans' | 'font-serif' | 'font-mono' | 'font-title'
 
 export type TFontSize =
   | 'text-xs'
@@ -8429,6 +8384,14 @@ export type TPseudoClassVariants =
   | 'lg:'
   | 'xl:'
   | '2xl:'
+  | 'aria-checked:'
+  | 'aria-disabled:'
+  | 'aria-expanded:'
+  | 'aria-hidden:'
+  | 'aria-pressed:'
+  | 'aria-readonly:'
+  | 'aria-required:'
+  | 'aria-selected:'
 
 //////////// Utility Function generic type
 
@@ -8441,12 +8404,14 @@ type TUtilityFunction<T extends string> = (
     | null
     | undefined
     | {
-        [key in
-          | T
-          | `${TPseudoClassVariants}${T}`
-          | `!${T}`
-          | `${TPseudoClassVariants}!${T}`
-          | TTailwindString]?: boolean
+        [
+          key in
+            | T
+            | `${TPseudoClassVariants}${T}`
+            | `!${T}`
+            | `${TPseudoClassVariants}!${T}`
+            | TTailwindString
+        ]?: boolean
       }
     | TTailwindString
   >
