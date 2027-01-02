@@ -7,16 +7,10 @@ import { useEffect, useState } from 'preact/hooks'
 import { useText } from 'preact-i18n'
 import ChildrenProp from 'models/ChildrenProp'
 import WalletContext from 'context/WalletContext'
-import env from 'helpers/env'
 
 const client = createPublicClient({
   chain: mainnet,
-  transport: fallback([
-    ...(env.VITE_ALCHEMY_KEY
-      ? [http(`https://eth-mainnet.g.alchemy.com/v2/${env.VITE_ALCHEMY_KEY}`)]
-      : []),
-    http(),
-  ]),
+  transport: fallback([http('https://ethereum-rpc.publicnode.com'), http()]),
 })
 
 function toAddress(accounts: readonly string[]) {

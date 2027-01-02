@@ -28,7 +28,6 @@ jobs:
         shell: bash
       - name: Build code
         env:
-          VITE_ALCHEMY_KEY: ${{ secrets.VITE_ALCHEMY_KEY }}
           VITE_BACKEND_URL: ${{ secrets.VITE_BACKEND_URL }}
           NODE_ENV: ${{ secrets.NODE_ENV }}
         run: bun run build

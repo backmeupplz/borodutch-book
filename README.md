@@ -12,7 +12,6 @@ This is the website for the Borodutch Book.
 
 | Name               | Description                   |
 | ------------------ | ----------------------------- |
-| `VITE_ALCHEMY_KEY` | Alchemy API key (optional)    |
 | `VITE_BACKEND_URL` | URL of the backend            |
 | `NODE_ENV`         | `development` or `production` |
 
